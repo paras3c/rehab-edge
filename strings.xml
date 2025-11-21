@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RehabEdge</string>
+    <string name="permission_title">Camera Access Required</string>
+    <string name="permission_message">RehabEdge uses your device camera to track exercise form in real-time. All processing happens on-device - no video is uploaded to the cloud.</string>
+    <string name="enable_camera">Enable Camera</string>
+    <string name="privacy_on_device">100% On-Device Processing</string>
+    <string name="privacy_no_cloud">No Cloud Upload</string>
+    <string name="privacy_arm_optimized">Optimized for Arm Architecture</string>
+    <string name="feedback_ready">Ready to begin bicep curls</string>
+    <string name="feedback_extend">Extend arm fully to begin</string>
+    <string name="feedback_good_start">Good start! Keep curling...</string>
+    <string name="feedback_keep_curling">Keep curling up...</string>
+    <string name="feedback_good_squeeze">Good squeeze! Now lower slowly...</string>
+    <string name="feedback_curl_higher">Curl higher for full contraction</string>
+    <string name="feedback_lower_slowly">Lower slowly, control the motion...</string>
+    <string name="feedback_rep_complete">Rep complete! Excellent form 💪</string>
+    <string name="feedback_extend_between">Extend arm fully between reps</string>
+    <string name="feedback_next_rep">Ready for next rep!</string>
+    <string name="label_reps">REPS</string>
+    <string name="label_angle">Angle</string>
+    <string name="label_form">Form</string>
+    <string name="inference_gpu">Inference: Arm Mali GPU</string>
+    <string name="inference_latency">~%1$dms / frame</string>
+</resources>
